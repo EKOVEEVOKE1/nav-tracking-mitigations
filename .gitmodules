@@ -1,3 +1,6 @@
 [submodule "license-list-XML"]
 	path = license-list-XML
 	url = https://github.com/spdx/license-list-XML/
+[submodule ".github/workflows/repo"]
+	path = .github/workflows/repo
+	url = https://github.com/spdx/license-list-XML/
